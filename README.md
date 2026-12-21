@@ -129,3 +129,9 @@ npm test
 node src/main.mjs allbirds.com
 node src/main.mjs --standby
 ```
+
+## Related Tools & Actors
+
+- **[Web Table, Pricing & Lead Extractor (HTTP / MCP Ready)](https://apify.com/pumpkin_energy_1hf/clean-table-lead-extractor)** — Pure-HTTP Apify Actor extracting structured HTML tables (JSON & RFC 4180 CSV), SaaS pricing tiers, Schema.org JSON-LD metadata, and public business contact leads without browser overhead.
+- **[2026 Open-Source AI Commercial License & Scraping TCO Calculator](https://stardotclub.com/stack/)** — Free interactive reference for auditing 2026 open-source AI commercial license limits and comparing monthly scraping/workflow costs across Apify Pure-HTTP PPE, Firecrawl, Bright Data, n8n, Make, and Zapier.
+- **[20-Store Pure-HTTP Benchmark & MCP Schema Gist](https://gist.github.com/krisx88/e25881f3d54dc166e20a2e42e629cab9)** — Full 20-store real pure-HTTP measurement table (`18/20` parsed, `0.0425 CU/1k` projected), anonymized JSON samples, and MCP tool definitions.
