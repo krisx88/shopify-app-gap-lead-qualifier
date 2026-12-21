@@ -1,5 +1,7 @@
 # Shopify App-Gap & Revenue-Leak Lead Qualifier (MCP-First)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-krisx88-shopify-app-gap-lead-qualifier-ffb56e98/badge.svg)](https://www.tensorblock.co/mcp/servers/github-krisx88-shopify-app-gap-lead-qualifier-ffb56e98)
+
 Fast, pure-HTTP Shopify storefront auditor built for e-commerce agencies, B2B SaaS outbound teams, and AI sales agents. Qualify domains in real time with Online Store 2.0 three-layer app fingerprinting, catalog scale estimation, deterministic `0-100` Revenue-Leak scoring, and factual outreach hooks — with **zero charge** on non-Shopify, password-protected, blocked, or unreachable domains.
 
 ## Why Use This Actor Instead of Static Databases or Browser Scrapers
