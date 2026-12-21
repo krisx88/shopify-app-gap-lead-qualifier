@@ -1,0 +1,131 @@
+{
+  "actorSpecification": 1,
+  "title": "Qualified Shopify Leads Dataset",
+  "description": "Compact MCP-ready records (<= 450 tokens per store) with OS 2.0 3-layer app detection, catalog scale, deterministic 0-100 Revenue-Leak Score, and factual outreach hooks.",
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "domain": {
+        "type": "string",
+        "title": "Domain"
+      },
+      "normalized_url": {
+        "type": "string",
+        "title": "Normalized URL"
+      },
+      "status": {
+        "type": "string",
+        "title": "Audit Status",
+        "enum": [
+          "qualified",
+          "qualified_partial",
+          "not_shopify",
+          "password_protected",
+          "blocked_403",
+          "rate_limited_429",
+          "unreachable",
+          "invalid_url_blocked"
+        ]
+      },
+      "is_shopify": {
+        "type": "boolean",
+        "title": "Is Shopify"
+      },
+      "charged_event": {
+        "type": ["string", "null"],
+        "title": "Charged PPE Event"
+      },
+      "store_profile": {
+        "type": ["object", "null"],
+        "title": "Store Profile"
+      },
+      "detected_apps": {
+        "type": "array",
+        "title": "Detected Growth Apps"
+      },
+      "missing_categories": {
+        "type": "array",
+        "title": "Missing Growth Categories"
+      },
+      "scoring": {
+        "type": "object",
+        "title": "Revenue-Leak Scoring"
+      },
+      "pitch_angles": {
+        "type": "array",
+        "title": "Outreach Pitch Hooks"
+      },
+      "warnings": {
+        "type": "array",
+        "title": "Warnings"
+      },
+      "meta": {
+        "type": "object",
+        "title": "Audit Metadata"
+      }
+    },
+    "required": [
+      "domain",
+      "normalized_url",
+      "status",
+      "is_shopify",
+      "charged_event",
+      "detected_apps",
+      "missing_categories",
+      "scoring",
+      "pitch_angles",
+      "meta"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Qualified Leads Overview",
+      "description": "High-signal sales qualification view sorted by Revenue-Leak Score.",
+      "transformation": {
+        "fields": [
+          "domain",
+          "status",
+          "is_shopify",
+          "charged_event",
+          "scoring",
+          "missing_categories",
+          "pitch_angles"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "is_shopify": {
+            "label": "Shopify",
+            "format": "boolean"
+          },
+          "charged_event": {
+            "label": "Charged Event",
+            "format": "text"
+          },
+          "scoring": {
+            "label": "Score & Grade",
+            "format": "object"
+          },
+          "missing_categories": {
+            "label": "Missing Categories",
+            "format": "array"
+          },
+          "pitch_angles": {
+            "label": "Pitch Hooks",
+            "format": "array"
+          }
+        }
+      }
+    }
+  }
+}

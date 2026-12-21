@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-app-gap-lead-qualifier",
+  "title": "Shopify App-Gap & Revenue-Leak Lead Qualifier (MCP-First)",
+  "description": "Pure-HTTP Shopify growth-stack auditor for agencies, SaaS sales teams, and AI Agents. Detects 20 core apps across OS 2.0 layers, computes a deterministic 0-100 Revenue-Leak Score with outreach hooks, supports Streamable HTTP MCP, and charges zero events on non-Shopify or unreachable domains.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

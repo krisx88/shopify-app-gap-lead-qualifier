@@ -1,0 +1,76 @@
+{
+  "title": "Shopify App-Gap & Revenue-Leak Lead Qualifier Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Store Domains or URLs",
+      "type": "array",
+      "description": "List of store domains or URLs to qualify (e.g. allbirds.com or https://example.com). Non-Shopify, password-protected, 403/429, and unreachable sites incur zero store-qualified event charges.",
+      "editor": "stringList",
+      "prefill": [
+        "allbirds.com",
+        "deathwishcoffee.com"
+      ]
+    },
+    "startUrls": {
+      "title": "Start URLs (Request List Compatibility)",
+      "type": "array",
+      "description": "Optional Apify request list sources format [{ \"url\": \"https://...\" }]. Merged with urls if both are supplied.",
+      "editor": "requestListSources"
+    },
+    "includeCatalogProbe": {
+      "title": "Probe Public /products.json Catalog",
+      "type": "boolean",
+      "description": "Fetch /products.json?limit=250 to estimate SKU count, USD median price, and consumable niche status. Falls back gracefully if a store restricts /products.json.",
+      "default": true
+    },
+    "minScoreFilter": {
+      "title": "Minimum Revenue-Leak Score Filter",
+      "type": "integer",
+      "description": "Only push qualified leads with Revenue-Leak Score >= this threshold (0-100) to the output list when filtering.",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 100
+    },
+    "targetMissingCategories": {
+      "title": "Target Missing Categories Filter",
+      "type": "array",
+      "description": "Optional filter keeping qualified stores missing at least one of these categories.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "email_sms",
+          "subscriptions",
+          "reviews_ugc",
+          "loyalty",
+          "helpdesk",
+          "attribution_upsell"
+        ]
+      }
+    },
+    "maxConcurrency": {
+      "title": "Max Pure-HTTP Concurrency",
+      "type": "integer",
+      "description": "Number of stores audited concurrently using pure HTTP I/O (1-25).",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "timeoutMs": {
+      "title": "Per-Request Timeout (ms)",
+      "type": "integer",
+      "description": "HTTP timeout per request in milliseconds (3000-15000).",
+      "default": 8000,
+      "minimum": 3000,
+      "maximum": 15000
+    },
+    "useDatacenterProxyFallback": {
+      "title": "Datacenter Proxy Fallback on 403/429",
+      "type": "boolean",
+      "description": "Direct HTTP ($0 proxy cost) is always used first. Enable this to allow a single datacenter proxy retry on HTTP 403/429 when Apify proxy credentials are configured.",
+      "default": false
+    }
+  }
+}

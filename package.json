@@ -1,0 +1,18 @@
+{
+  "name": "shopify-app-gap-lead-qualifier",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Pure-HTTP Apify Pay-Per-Event and MCP-First Actor that audits Shopify stores across 20 high-AOV growth apps (OS 2.0 3-layer fingerprints), scores Revenue-Leak (0-100), and charges zero events on non-Shopify or dead sites.",
+  "main": "src/main.mjs",
+  "scripts": {
+    "start": "node src/main.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.4.2",
+    "undici": "^7.5.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

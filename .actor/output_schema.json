@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Shopify App-Gap & Revenue-Leak Qualifier Output",
+  "description": "Compact per-store audit records stored in the default dataset plus an aggregated RUN_SUMMARY in the default key-value store.",
+  "properties": {
+    "leads": {
+      "type": "string",
+      "title": "Store Audit Records (Dataset)",
+      "description": "Per-store qualification results including OS 2.0 3-layer detected apps, missing growth categories, Revenue-Leak Score, and outreach hooks.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run Summary (Key-Value Store)",
+      "description": "Aggregated counts by status, grade distribution, and exact Pay-Per-Event billing totals.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    }
+  }
+}

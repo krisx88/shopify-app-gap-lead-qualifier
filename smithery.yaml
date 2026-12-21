@@ -1,0 +1,36 @@
+# Smithery configuration file: https://smithery.ai/docs/config
+# Server: Shopify App-Gap & Revenue-Leak Lead Qualifier (MCP-First)
+# Apify Actor ID: cDy8xfRZ3jEMBwu1e (Build 1.0.2 SUCCEEDED)
+# Apify Store URL: https://apify.com/pumpkin_energy_1hf/shopify-app-gap-lead-qualifier
+# Standby Base URL: https://pumpkin-energy-1hf--shopify-app-gap-lead-qualifier.apify.actor
+# Live Standby MCP Endpoint (paste into Smithery's Remote URL field):
+#   https://pumpkin-energy-1hf--shopify-app-gap-lead-qualifier.apify.actor/mcp
+# Public Companion Repo: https://github.com/krisx88/shopify-app-gap-lead-qualifier
+
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    required:
+      - apifyApiToken
+    properties:
+      apifyApiToken:
+        type: string
+        title: "Apify API Token"
+        description: "Personal Apify API token (sent as Bearer header to the Standby MCP endpoint). Apify Free accounts include $5/month in platform credit."
+      includeCatalogProbe:
+        type: boolean
+        title: "Include /products.json Catalog Probe"
+        default: true
+        description: "Fetch public /products.json to estimate sample SKU count, median USD price, and AOV tier."
+      timeoutMs:
+        type: integer
+        title: "Per-Store HTTP Timeout (ms)"
+        default: 8000
+        minimum: 3000
+        maximum: 15000
+        description: "Timeout in milliseconds for each pure-HTTP storefront request."
+  exampleConfig:
+    apifyApiToken: "apify_api_example_token_here"
+    includeCatalogProbe: true
+    timeoutMs: 8000

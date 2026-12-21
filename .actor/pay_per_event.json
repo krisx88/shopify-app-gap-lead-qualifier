@@ -1,0 +1,14 @@
+{
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor Run Start",
+      "eventDescription": "Charged once when a batch Actor run starts.",
+      "eventPriceUsd": 0.005
+    },
+    "store-qualified": {
+      "eventTitle": "Valid Shopify Store Qualified",
+      "eventDescription": "Charged strictly for live qualified or qualified_partial Shopify stores ($4.00 per 1,000 valid stores). Non-Shopify, password-protected, 403/429, unreachable, and blocked SSRF inputs incur zero charge.",
+      "eventPriceUsd": 0.004
+    }
+  }
+}
