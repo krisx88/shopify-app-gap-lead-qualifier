@@ -130,6 +130,15 @@ node src/main.mjs allbirds.com
 node src/main.mjs --standby
 ```
 
+## Glama MCP Server Listing
+
+[![krisx88/shopify-app-gap-lead-qualifier MCP server](https://glama.ai/mcp/servers/krisx88/shopify-app-gap-lead-qualifier/badges/score.svg)](https://glama.ai/mcp/servers/krisx88/shopify-app-gap-lead-qualifier)
+
+Inspect the hosted server on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/krisx88/shopify-app-gap-lead-qualifier) before installing or connecting your client:
+
+- Browse the server's exposed MCP tools (`qualify_shopify_store` and `batch_qualify_shopify_stores`) and check its quality score.
+- Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Related Tools & Actors
 
 - **[Web Table, Pricing & Lead Extractor (HTTP / MCP Ready)](https://apify.com/pumpkin_energy_1hf/clean-table-lead-extractor)** — Pure-HTTP Apify Actor extracting structured HTML tables (JSON & RFC 4180 CSV), SaaS pricing tiers, Schema.org JSON-LD metadata, and public business contact leads without browser overhead.
